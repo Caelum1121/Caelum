@@ -6,6 +6,10 @@
   .about-containers {
     flex-wrap: wrap;
   }
+
+  #projects .about-containers {
+    grid-template-columns: repeat(2, 1fr);
+  }
   #contact,
   #projects {
     height: fit-content;
@@ -44,6 +48,16 @@
   }
   .about-containers {
     margin-top: 0;
+  }
+
+  #about .section-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  #about .section__pic-container {
+    width: 275px;
+    height: 275px;
   }
 }
 
@@ -99,5 +113,21 @@
   }
   .text-container {
     text-align: justify;
+  }
+
+  #projects .about-containers {
+    grid-template-columns: 1fr;
+  }
+
+  #about .section__pic-container {
+    width: auto;
+    height: 46vw;
+    max-width: 275px;
+    max-height: 275px;
+    margin: 0 auto 2rem;
+  }
+  .project-title {
+    font-size: 1.25rem;
+    min-height: auto;
   }
 }
