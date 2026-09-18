@@ -130,4 +130,10 @@
     font-size: 1.25rem;
     min-height: auto;
   }
+
+  #projects .details-container {
+    width: 100%;
+    min-width: unset;
+    flex: 1 1 100%;
+  }
 }

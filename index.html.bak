@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- HEAD -->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+  <link rel="icon" type="image/x-icon" href="/assets/Caelum's Logo.png">
+  <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="desktop-nav">
+    <div class="logo">Caelum Chang</div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HAMBUGER-NAV -->
+  <nav id="hamburger-nav">
+    <div class="logo">Caelum Chang</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PROFILE SECTION -->
+  <section id="profile">
+
+    <div class="section__pic-container">
+      <img src="./assets/profile-pic.png" alt="Chang Fang Cih's profile picture" />
+    </div>
+
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Caelum Chang</h1>
+      <p class="section__text__p2">Software Developer</p>
+
+      <div class="btn-container">
+        <button class="btn btn-color-2" onclick="window.open('./assets/resume.pdf')">
+          Download CV
+        </button>
+        <button class="btn btn-color-1" onclick="location.href='./#contact'">
+          Contact Info
+        </button>
+      </div>
+
+      <div id="socials-container">
+        <!-- <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://linkedin.com/'"
+          /> -->
+        <img src="./assets/github.png" alt="My Github profile" class="icon"
+          onclick="location.href='https://github.com/Caelum1121'" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+
+    <p class="section__text__p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+
+    <!-- ABOUT PHOTO -->
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img src="./assets/about-pic.jpg" alt="Profile picture" class="about-pic" />
+      </div>
+
+      <div class="about-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <img src="./assets/experience.png" alt="Experience icon" class="icon" />
+            <h3>Experience</h3>
+            <p>2+ years <br />Fullstack/DevOps Development</p>
+          </div>
+
+          <div class="details-container">
+            <img src="./assets/education.png" alt="Education icon" class="icon" />
+            <h3>Education</h3>
+            <p>RMIT Bachelor Degree Of IT</p>
+          </div>
+        </div>
+
+        <div class="text-container">
+          <p>
+            - 🔭 I’m currently working on <a
+              href="https://student-time-management-app-beta.vercel.app/">Todo-Application</a> <br>
+
+            - 🌱 I’m currently learning <b>AI</b> <br>
+
+            - 💬 Ask me about <b>MERN, HTML, CSS, JS, DevOps, AWS Services</b> <br>
+
+            - 📫 How to reach me <a href="mailto:caelumz1121@gmail.com">Send Email</a> <br>
+
+            - ⚡ Fun fact <b>I think I'm a talkative person.</b>
+
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
+  </section>
+
+  <!-- EXPERINECE SECTION -->
+  <section id="experience">
+    <p class="section__text__p1">Explore My</p>
+    <h1 class="title">Experience</h1>
+
+    <div class="experience-details-container">
+
+
+      <div class="about-containers">
+
+        <!-- Website Development -->
+        <div class="details-container">
+          <h2 class="experience-sub-title">Website Development</h2>
+          <div class="article-container">
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>HTML/CSS</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>MERN</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>SQL</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>JavaScript</h3>
+                <p>Basic</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- DevOps Development -->
+        <div class="details-container">
+          <h2 class="experience-sub-title">DevOps Development</h2>
+          <div class="article-container">
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Jenkins</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Kubernetes</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Tomcat</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Git</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
+  </section>
+
+  <!-- PROJECT SECTION -->
+  <section id="projects">
+    <p class="section__text__p1">Browse My Recent</p>
+    <h1 class="title">Projects</h1>
+
+    <div class="experience-details-container">
+      <div class="about-containers">
+
+        <!-- Project1 -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="#" onclick="openModal('portfolioModal1')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-1.png" alt="Project 1" class="project-img" />
+            </a>
+
+          </div>
+          <h2 class="experience-sub-title project-title">E-commerce Ticket Application</h2>
+
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="location.href='https://cosc3060-2024-final-project-team-genius-r4xi.onrender.com/'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- Project2 -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="#" onclick="openModal('portfolioModal2')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-2.png" alt="Project 2" class="project-img" />
+            </a>
+
+          </div>
+          <h2 class="experience-sub-title project-title">Business Website for Etong</h2>
+
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="location.href='https://e-tong.com'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- Project3 -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="#" onclick="openModal('portfolioModal3')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-3.png" alt="Project 3" class="project-img" />
+            </a>
+
+          </div>
+          <h2 class="experience-sub-title project-title">University Equipment Management System</h2>
+
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/Caelum1121/University-Equipment-Management-System'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- Project4 -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="#" onclick="openModal('portfolioModal4')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-4.jpg" alt="Project 4" class="project-img" />
+            </a>
+
+          </div>
+          <h2 class="experience-sub-title project-title">Do-To Website Application for University Students</h2>
+
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="location.href='https://student-time-management-app-beta.vercel.app/'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <p class="section__text__p1">Get in Touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <!-- EMAIL -->
+      <div class="contact-info-container">
+        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+        <p><a href="mailto:Caelumz1121@gmail.com">Caelumz1121@gmail.com</a></p>
+      </div>
+      <!-- LINKEDIN -->
+      <!-- <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com">LinkedIn</a></p>
+        </div> -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p>Copyright &#169; 2023 Caelum Chang. All Rights Reserved.</p>
+  </footer>
+  <br>
+
+  <!-- Modal -->
+  <div id="portfolioModal1" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModal1')">&times;</span>
+      <h2>E-commerce Ticket Application</h2>
+      <p>Included a shopping cart and discission forum with User, Admin management system. </p>
+      <ul>
+        <li><strong>Fontend:</strong> Bootstrap, Material-UI</li>
+        <li><strong>Backend:</strong> Node.js, Express, MongoDB</li>
+        <li><strong>Date:</strong> June 2024</li>
+      </ul>
+      <span class="modal-link" target="_blank" onclick="closeModal('portfolioModal1')">Close</span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+  <div id="portfolioModal2" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModal2')">&times;</span>
+      <h2>Business Website for Etong</h2>
+      <p>Included a contact form to collect user's data and show up information.</p>
+      <ul>
+        <li><strong>Fontend:</strong> Bootstrap, Material-UI</li>
+        <li><strong>Backend:</strong> Node.js, Express, MongoDB</li>
+        <li><strong>Date:</strong> October 2024</li>
+      </ul>
+      <span class="modal-link" target="_blank" onclick="closeModal('portfolioModal2')">Close</a>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+  <div id="portfolioModal3" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModal3')">&times;</span>
+      <h2>Equipment Lending System</h2>
+      <p>A campus equipment lending management system supporting multiple roles (Student, Academic Staff, Professional
+        Staff, Admin) with login, borrowing requests, and database management features.</p>
+      <ul>
+        <li><strong>Frontend:</strong> JavaFX</li>
+        <li><strong>Backend:</strong> Java, Maven</li>
+        <li><strong>Database:</strong> Supabase (PostgreSQL)</li>
+        <li><strong>Project Duration:</strong> May 2, 2025 - May 18, 2025</li>
+        <li><strong>Team Members:</strong> Chang Fang Cih, Do Minh Thinh, Nguyen Ngan Anh, Ryota Ray Suziki</li>
+      </ul>
+      <p>Test accounts available for demo: Student, Academic Staff, Professional Staff, Admin</p>
+      <span class="modal-link" target="_blank" onclick="closeModal('portfolioModal3')">Close</span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+
+  <div id="portfolioModal4" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModal4')">&times;</span>
+      <h2>Student Time Management Solution</h2>
+      <p>An AI-powered time management solution designed for university students to optimize productivity and handle
+        daily academic tasks efficiently.</p>
+      <ul>
+        <li><strong>Frontend:</strong> React 18 + TypeScript + Vite</li>
+        <li><strong>Styling:</strong> Modern CSS3 with Flexbox/Grid + Custom Animations</li>
+        <li><strong>State Management:</strong> React Hooks (useState, useEffect, useRef)</li>
+        <li><strong>Storage:</strong> LocalStorage with JSON/CSV import/export</li>
+        <li><strong>AI Features:</strong> Smart Task Suggestions, Time Estimation, Productivity Analysis</li>
+        <li><strong>Deployment:</strong> Vercel / Netlify with CI/CD</li>
+        <li><strong>Hackathon:</strong> NAVER Vietnam AI Hackathon 2025</li>
+        <li><strong>Developer:</strong> Caelum1121</li>
+      </ul>
+      <p>Supports full CRUD operations, multiple views (List, Calendar, Analytics, AI Assistant, Data Manager, Debug),
+        advanced analytics, and responsive design for all devices.</p>
+      <div class="modal-links">
+        <a href="https://github.com/Caelum1121/student-time-management-app.git" target="_blank">GitHub Repo</a> |
+        <span>Live Demo: Coming Soon</span>
+      </div>
+      <span class="modal-link" onclick="closeModal('portfolioModal4')">Close</span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+
+
+</html>

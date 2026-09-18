@@ -1,27 +1,474 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <!-- HEAD -->
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-    <link rel="icon" type="image/x-icon" href="/assets/Caelum's Logo.png">
-    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<!-- HEAD -->
 
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caelum Chang | Software Developer & Systems Architect</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+  <link rel="icon" type="image/x-icon" href="./assets/Caelum's Logo.png">
+  <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</head>
 
-    <!-- NAV -->
-    <nav id="desktop-nav">
-      <div class="logo">Caelum Chang</div>
-      <div>
+<body>
+
+  <!-- NAV -->
+  <nav id="desktop-nav">
+    <div class="logo">Caelum Chang</div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HAMBURGER-NAV -->
+  <nav id="hamburger-nav">
+    <div class="logo">Caelum Chang</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PROFILE SECTION -->
+  <section id="profile">
+    <div class="section__pic-container">
+      <img src="./assets/profile-pic.png" alt="Chang Fang Cih's profile picture" />
+    </div>
+
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Caelum Chang</h1>
+      <p class="section__text__p2">Software Developer</p>
+
+      <div class="btn-container">
+        <button class="btn btn-color-2" onclick="window.open('./assets/resume.pdf')">
+          Download CV
+        </button>
+        <button class="btn btn-color-1" onclick="location.href='./#contact'">
+          Contact Info
+        </button>
+      </div>
+
+      <div id="socials-container">
+        <img src="./assets/github.png" alt="My Github profile" class="icon"
+          onclick="window.open('https://github.com/caelum1121', '_blank')" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <p class="section__text__p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+
+    <!-- ABOUT PHOTO -->
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img src="./assets/about-pic.jpg" alt="Profile picture" class="about-pic" />
+      </div>
+
+      <div class="about-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <img src="./assets/experience.png" alt="Experience icon" class="icon" />
+            <h3>Experience</h3>
+            <p>2+ years <br />Software & Cloud Systems</p>
+          </div>
+
+          <div class="details-container">
+            <img src="./assets/education.png" alt="Education icon" class="icon" />
+            <h3>Education</h3>
+            <p>RMIT University Vietnam <br />Bachelor of IT (Enterprise Systems)</p>
+          </div>
+        </div>
+
+        <div class="text-container">
+          <p>
+            - 🔭 Focused on <b>Intelligent Software Engineering & Highly Available Self-Healing Systems</b> <br>
+            - 🌱 Actively exploring <b>Cloud-Native Architectures, Autonomous Pod Recovery, and AI4SE</b> <br>
+            - 💬 Ask me about <b>AWS Cloud, Kubernetes, Microservices, React, Node.js, Swift, and CI/CD Pipelines</b>
+            <br>
+            - 📫 How to reach me: <a href="mailto:caelumz1121@gmail.com">caelumz1121@gmail.com</a> <br>
+            - ⚡ Vision: <b>Bridging academic systems research with large-scale industrial software deployment.</b>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience">
+    <p class="section__text__p1">Explore My</p>
+    <h1 class="title">Experience & Skills</h1>
+
+    <div class="experience-details-container">
+      <div class="about-containers">
+
+        <!-- Software Engineering -->
+        <div class="details-container">
+          <h2 class="experience-sub-title">Software Engineering</h2>
+          <div class="article-container">
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Java</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>JavaScript / TS</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Python</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>React / Next.js</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Node / Express</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Swift / SwiftUI</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>SQL / MySQL</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>RESTful APIs</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Cloud, DevOps & Infrastructure -->
+        <div class="details-container">
+          <h2 class="experience-sub-title">Cloud & Infrastructure</h2>
+          <div class="article-container">
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>AWS Cloud</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Kubernetes (K3s)</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Docker</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Jenkins CI/CD</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Ansible</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Prometheus</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Git / GitHub</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>DynamoDB</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
+  </section>
+
+  <!-- PROJECT SECTION -->
+  <section id="projects">
+    <p class="section__text__p1">Browse My Recent</p>
+    <h1 class="title">Projects</h1>
+
+    <div class="experience-details-container">
+      <div class="about-containers">
+
+        <!-- Project 1: Digital Passport (Neax Capstone) -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModalDigitalPassport')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-digital-passport.png"
+                alt="Digital Product Passport & IoT Traceability Platform" class="project-img" />
+            </a>
+          </div>
+          <h2 class="experience-sub-title project-title">Digital Product Passport & IoT Traceability Platform</h2>
+          <div class="project-tags">
+            <span class="tag-pill">AWS (EC2/Lambda)</span>
+            <span class="tag-pill">Polygon Blockchain</span>
+            <span class="tag-pill">Isolation Forest AI</span>
+            <span class="tag-pill">RDS PostgreSQL</span>
+            <span class="tag-pill">IoT & OCR</span>
+            <span class="tag-pill">UFLPA Compliance</span>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModalDigitalPassport')">
+              Details
+            </button>
+            <button class="btn btn-color-1 project-btn"
+              onclick="window.open('https://www.rmitvn-showcase.com/thetrailblazers', '_blank')">
+              Showcase
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 2: DevOps CI/CD & Kubernetes -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModalDevOps')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-devops.png" alt="Cloud-Native CI/CD & Kubernetes Infrastructure"
+                class="project-img" />
+            </a>
+          </div>
+          <h2 class="experience-sub-title project-title">Automated Cloud-Native CI/CD & Kubernetes Infrastructure</h2>
+          <div class="project-tags">
+            <span class="tag-pill">Jenkins</span>
+            <span class="tag-pill">Kubernetes K3s</span>
+            <span class="tag-pill">Docker</span>
+            <span class="tag-pill">Ansible</span>
+            <span class="tag-pill">Prometheus</span>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModalDevOps')">
+              Details
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 3: TRASH! iOS CoreML App -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModalTrashIos')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-trash-ios.png" alt="TRASH! Gamified Waste Sorting iOS App"
+                class="project-img" />
+            </a>
+          </div>
+          <h2 class="experience-sub-title project-title">TRASH! – Gamified Waste Sorting iOS App</h2>
+          <div class="project-tags">
+            <span class="tag-pill">Swift</span>
+            <span class="tag-pill">SwiftUI</span>
+            <span class="tag-pill">Apple CoreML</span>
+            <span class="tag-pill">CoreData</span>
+            <span class="tag-pill">Vision</span>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModalTrashIos')">
+              Details
+            </button>
+            <button class="btn btn-color-1 project-btn"
+              onclick="window.open('https://github.com/caelum1121', '_blank')">
+              GitHub
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 4: Commercial Event Ticketing System -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModal1')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-1.png" alt="Commercial Event Ticketing System" class="project-img" />
+            </a>
+          </div>
+          <h2 class="experience-sub-title project-title">Commercial Full-Stack Event Ticketing System</h2>
+          <div class="project-tags">
+            <span class="tag-pill">React</span>
+            <span class="tag-pill">Node.js</span>
+            <span class="tag-pill">Express</span>
+            <span class="tag-pill">MySQL ACID</span>
+            <span class="tag-pill">REST APIs</span>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModal1')">
+              Details
+            </button>
+            <button class="btn btn-color-1 project-btn"
+              onclick="window.open('https://cosc3060-2024-final-project-team-genius-r4xi.onrender.com/', '_blank')">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 5: ETONG Commercial Website -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModal2')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-2.png" alt="Business Website for ETONG" class="project-img" />
+            </a>
+          </div>
+          <h2 class="experience-sub-title project-title">Corporate Commercial Showcase for ETONG</h2>
+          <div class="project-tags">
+            <span class="tag-pill">Node.js</span>
+            <span class="tag-pill">Express</span>
+            <span class="tag-pill">SCSS / BEM</span>
+            <span class="tag-pill">MVC Pattern</span>
+            <span class="tag-pill">Production</span>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModal2')">
+              Details
+            </button>
+            <button class="btn btn-color-1 project-btn" onclick="window.open('https://e-tong.com', '_blank')">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 6: Student Time Management Solution -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModal4')">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
+              </div>
+              <img src="./assets/project-4.jpg" alt="Student Time Management Solution" class="project-img" />
+            </a>
+          </div>
+          <h2 class="experience-sub-title project-title">Student Time Management Solution (AI Hackathon)</h2>
+          <div class="project-tags">
+            <span class="tag-pill">React 18</span>
+            <span class="tag-pill">TypeScript</span>
+            <span class="tag-pill">Vite</span>
+            <span class="tag-pill">AI Suggestions</span>
+            <span class="tag-pill">Vercel</span>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModal4')">
+              Details
+            </button>
+            <button class="btn btn-color-1 project-btn"
+              onclick="window.open('https://student-time-management-app-beta.vercel.app/', '_blank')">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <p class="section__text__p1">Get in Touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <div class="contact-info-container">
+        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+        <p><a href="mailto:caelumz1121@gmail.com">caelumz1121@gmail.com</a></p>
+      </div>
+      <div class="contact-info-container">
+        <img src="./assets/github.png" alt="GitHub icon" class="icon contact-icon" />
+        <p><a href="https://github.com/caelum1121" target="_blank">github.com/caelum1121</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <nav>
+      <div class="nav-links-container">
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
@@ -30,510 +477,200 @@
         </ul>
       </div>
     </nav>
+    <p>Copyright &#169; 2026 Caelum Chang (張芳慈). All Rights Reserved.</p>
+  </footer>
+  <br>
 
-    <!-- HAMBUGER-NAV -->
-    <nav id="hamburger-nav">
-      <div class="logo">Caelum Chang</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
+  <!-- MODALS -->
 
-    <!-- PROFILE SECTION -->
-    <section id="profile">
-
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="Chang Fang Cih's profile picture" />
-      </div>
-
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Caelum Chang</h1>
-        <p class="section__text__p2">Fullstack/DevOps Developer</p>
-
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/resume.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-
-        <div id="socials-container">
-          <!-- <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://linkedin.com/'"
-          /> -->
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/Caelum1121'"
-          />
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about">
-
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-
-      <!-- ABOUT PHOTO -->
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-pic.jpg"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>2+ years <br />Fullstack/DevOps Development</p>
-            </div>
-
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>RMIT Bachelor Degree Of IT</p>
-            </div>
-          </div>
-          
-          <div class="text-container">
-            <p>
-              - 🔭 I’m currently working on <a href="https://student-time-management-app-beta.vercel.app/">Todo-Application</a> <br>
-
-              - 🌱 I’m currently learning <b>AI</b> <br>
-
-              - 💬 Ask me about <b>MERN, HTML, CSS, JS, DevOps, AWS Services</b> <br>
-
-              - 📫 How to reach me <a href="mailto:caelumz1121@gmail.com">Send Email</a> <br>
-
-              - ⚡ Fun fact <b>I think I'm a talkative person.</b>
-
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Arrow -->
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-
-    <!-- EXPERINECE SECTION -->
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-
-      <div class="experience-details-container">
-
-        
-        <div class="about-containers">
-
-          <!-- Website Development -->
-          <div class="details-container">
-            <h2 class="experience-sub-title">Website Development</h2>
-            <div class="article-container">
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML/CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MERN</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-
-            </div>
-          </div>
-
-          <!-- DevOps Development -->
-          <div class="details-container">
-            <h2 class="experience-sub-title">DevOps Development</h2>
-            <div class="article-container">
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Jenkins</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Kubernetes</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Tomcat</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Arrow -->
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-
-    <!-- PROJECT SECTION -->
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-
-      <div class="experience-details-container">
-        <div class="about-containers">
-          
-          <!-- Project1 -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <a class="portfolio-link" href="#" onclick="openModal('portfolioModal1')">
-                <div class="portfolio-hover">
-                  <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
-                </div>
-                <img
-                    src="./assets/project-1.png"
-                    alt="Project 1"
-                    class="project-img"
-                />
-              </a>
-
-            </div>
-            <h2 class="experience-sub-title project-title">E-commerce Ticket Application</h2>
-          
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://cosc3060-2024-final-project-team-genius-r4xi.onrender.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-
-          <!-- Project2 -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <a class="portfolio-link" href="#" onclick="openModal('portfolioModal2')">
-                <div class="portfolio-hover">
-                  <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
-                </div>
-                <img
-                    src="./assets/project-2.png"
-                    alt="Project 2"
-                    class="project-img"
-                />
-              </a>
-
-            </div>
-            <h2 class="experience-sub-title project-title">Business Website for Etong</h2>
-          
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://e-tong.com'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-
-          <!-- Project3 -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <a class="portfolio-link" href="#" onclick="openModal('portfolioModal3')">
-                <div class="portfolio-hover">
-                  <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
-                </div>
-                <img
-                    src="./assets/project-3.png"
-                    alt="Project 3"
-                    class="project-img"
-                />
-              </a>
-
-            </div>
-            <h2 class="experience-sub-title project-title">University Equipment Management System</h2>
-          
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Caelum1121/University-Equipment-Management-System'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-
-          <!-- Project4 -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <a class="portfolio-link" href="#" onclick="openModal('portfolioModal4')">
-                <div class="portfolio-hover">
-                  <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
-                </div>
-                <img
-                    src="./assets/project-4.jpg"
-                    alt="Project 4"
-                    class="project-img"
-                />
-              </a>
-
-            </div>
-            <h2 class="experience-sub-title project-title">Do-To Website Application for University Students</h2>
-          
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://student-time-management-app-beta.vercel.app/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Arrow -->
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <!-- EMAIL -->
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:Caelumz1121@gmail.com">Caelumz1121@gmail.com</a></p>
-        </div>
-        <!-- LINKEDIN -->
-        <!-- <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com">LinkedIn</a></p>
-        </div> -->
-      </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2023 Caelum Chang. All Rights Reserved.</p>
-    </footer>
-    <br>
-
-    <!-- Modal -->
-    <div id="portfolioModal1" class="custom-modal">
-      <div class="modal-content">
-        <span class="close-button" onclick="closeModal('portfolioModal1')">&times;</span>
-        <h2>E-commerce Ticket Application</h2>
-        <p>Included a shopping cart and discission forum with User, Admin management system. </p>
-        <ul>
-          <li><strong>Fontend:</strong> Bootstrap, Material-UI</li>
-          <li><strong>Backend:</strong> Node.js, Express, MongoDB</li>
-          <li><strong>Date:</strong> June 2024</li>
-        </ul>
-        <span class="modal-link" target="_blank" onclick="closeModal('portfolioModal1')">Close</span>
-      </div>
-    </div> 
-    <script src="script.js"></script> 
-
-    <div id="portfolioModal2" class="custom-modal">
-      <div class="modal-content">
-        <span class="close-button" onclick="closeModal('portfolioModal2')">&times;</span>
-        <h2>Business Website for Etong</h2>
-        <p>Included a contact form to collect user's data and show up information.</p>
-        <ul>
-          <li><strong>Fontend:</strong> Bootstrap, Material-UI</li>
-          <li><strong>Backend:</strong> Node.js, Express, MongoDB</li>
-          <li><strong>Date:</strong> October 2024</li>
-        </ul>
-        <span class="modal-link" target="_blank" onclick="closeModal('portfolioModal2')">Close</a>
-      </div>
-    </div>
-    <script src="script.js"></script>
-
-  <div id="portfolioModal3" class="custom-modal">
+  <!-- Modal 1: Digital Passport (Neax Capstone) -->
+  <div id="portfolioModalDigitalPassport" class="custom-modal">
     <div class="modal-content">
-      <span class="close-button" onclick="closeModal('portfolioModal3')">&times;</span>
-      <h2>Equipment Lending System</h2>
-      <p>A campus equipment lending management system supporting multiple roles (Student, Academic Staff, Professional Staff, Admin) with login, borrowing requests, and database management features.</p>
+      <span class="close-button" onclick="closeModal('portfolioModalDigitalPassport')">&times;</span>
+      <img src="./assets/project-digital-passport.png" alt="Digital Product Passport & IoT Traceability Platform"
+        class="modal-img" />
+      <h2>Digital Product Passport & IoT Traceability Platform</h2>
+      <p><strong>Role:</strong> Lead Cloud & Software Architect | <strong>Client / Org:</strong> Neax & RMIT University
+        (Industry Capstone Project)</p>
+      <p>
+        An enterprise-grade, <strong>AI and blockchain-powered supply chain traceability platform</strong> engineered to
+        streamline trade compliance with strict international regulations, such as the <strong>U.S. Uyghur Forced Labor
+          Prevention Act (UFLPA)</strong>. Focusing primarily on garment manufacturing, it transforms fragmented factory
+        records into a continuous, verifiable, and audit-ready evidence trail.
+      </p>
+      <p>
+        The system initializes the workflow at warehouse intake by collecting supplier and material data via
+        <strong>OCR</strong>, screens entities against the <strong>UFLPA Restricted List</strong>, and links the
+        incoming material batches with real-time factory <strong>IoT telemetry</strong> for robust end-to-end
+        traceability.
+      </p>
       <ul>
-        <li><strong>Frontend:</strong> JavaFX</li>
-        <li><strong>Backend:</strong> Java, Maven</li>
-        <li><strong>Database:</strong> Supabase (PostgreSQL)</li>
-        <li><strong>Project Duration:</strong> May 2, 2025 - May 18, 2025</li>
-        <li><strong>Team Members:</strong> Chang Fang Cih, Do Minh Thinh, Nguyen Ngan Anh, Ryota Ray Suziki</li>
+        <li><strong>Cloud & Serverless Infrastructure:</strong> Built on an EC2-based cloud system leveraging React, AWS
+          Lambda, RDS PostgreSQL, and S3 to convert disparate production logs into standardized daily records.</li>
+        <li><strong>Tri-Fold AI & Statistical Anomaly Detection:</strong> Production telemetry is evaluated through
+          three complementary detection methods: <em>Rules</em>, <em>Z-Score/IQR statistics</em>, and <em>Isolation
+            Forest</em> to detect unusual activity and compliance risks for UFLPA flagging. Results are synthesized via
+          a consensus rule to produce a clear, transparent, and explainable passport verdict for human auditors.</li>
+        <li><strong>Blockchain-Anchored Data Integrity:</strong> Verified events utilize SHA-256 hash chains, where
+          daily hashes are compressed into Merkle roots and anchored to the <strong>Polygon blockchain</strong>,
+          guaranteeing immutable proof while keeping sensitive enterprise data securely off-chain.</li>
+        <li><strong>US-Customs-Audit-Ready DPP:</strong> The final Digital Product Passport (DPP) consolidates complete
+          supply-chain provenance, IoT factory logs, AI verification verdicts, and cryptographic proofs into a single
+          US-Customs-audit-ready package.</li>
+        <li><strong>Academic & Industry Supervision:</strong> Supervised by Dr. Sreenivas Tirumala (Academic Supervisor)
+          & Dr. Khanh Nguyen (Industry Supervisor) with RMIT team "The Trailblazers".</li>
+        <li><strong>Tech Stack:</strong> AWS (EC2, Lambda, RDS PostgreSQL, S3, IAM), Polygon Blockchain, React, Python,
+          Isolation Forest, Z-Score/IQR, IoT Telemetry, OCR, Docker</li>
       </ul>
-      <p>Test accounts available for demo: Student, Academic Staff, Professional Staff, Admin</p>
-      <span class="modal-link" target="_blank" onclick="closeModal('portfolioModal3')">Close</span>
+      <div class="modal-links">
+        <a class="modal-link" href="https://www.rmitvn-showcase.com/thetrailblazers" target="_blank">Showcase
+          Website</a>
+        <span class="modal-link" onclick="closeModal('portfolioModalDigitalPassport')">Close</span>
+      </div>
     </div>
   </div>
-  <script src="script.js"></script>
 
+  <!-- Modal 2: DevOps CI/CD & Kubernetes -->
+  <div id="portfolioModalDevOps" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModalDevOps')">&times;</span>
+      <img src="./assets/project-devops.png" alt="Cloud-Native CI/CD & Kubernetes Infrastructure" class="modal-img" />
+      <h2>Automated Cloud-Native CI/CD & Kubernetes Infrastructure</h2>
+      <p><strong>Role:</strong> DevOps & Systems Infrastructure Engineer | <strong>Course:</strong> Systems Deployment &
+        Operations (COSC2767)</p>
+      <p>
+        Architected and deployed a multi-node production-ready CI/CD infrastructure automating build, test, and
+        zero-downtime microservices delivery.
+      </p>
+      <ul>
+        <li><strong>Automated Pipelines:</strong> Declarative Jenkins multi-branch pipelines integrated with Docker
+          multi-stage builds.</li>
+        <li><strong>Automated Provisioning:</strong> Ansible Playbooks for automated server configuration management and
+          staging/production environment parity.</li>
+        <li><strong>Container Orchestration:</strong> Microservices deployed on Kubernetes (K3s) with Ingress routing,
+          health/liveness probes, and automated self-healing pod recovery.</li>
+        <li><strong>Observability:</strong> Prometheus and Node Exporter monitoring infrastructure providing real-time
+          telemetry and anomaly diagnostics.</li>
+        <li><strong>Tech Stack:</strong> Jenkins, Kubernetes (K3s), Docker, Ansible, Prometheus, Node Exporter, MongoDB,
+          Node.js</li>
+      </ul>
+      <div class="modal-links">
+        <a class="modal-link" href="https://github.com/caelum1121" target="_blank">GitHub Profile</a>
+        <span class="modal-link" onclick="closeModal('portfolioModalDevOps')">Close</span>
+      </div>
+    </div>
+  </div>
 
+  <!-- Modal 3: TRASH! iOS CoreML App -->
+  <div id="portfolioModalTrashIos" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModalTrashIos')">&times;</span>
+      <img src="./assets/project-trash-ios.png" alt="TRASH! Gamified Waste Sorting iOS App" class="modal-img" />
+      <h2>TRASH! – Gamified Waste Sorting On-Device ML iOS Application</h2>
+      <p><strong>Role:</strong> iOS & Machine Learning Engineer | <strong>Platform:</strong> iOS (Swift / SwiftUI)</p>
+      <p>
+        Designed and developed an offline-first iOS mobile application educating users on waste classification through
+        real-time on-device machine learning and interactive physics-based gamification.
+      </p>
+      <ul>
+        <li><strong>Edge ML Inference:</strong> Integrated Apple CoreML with Vision Framework for real-time camera-based
+          classification of recyclable waste materials without network latency.</li>
+        <li><strong>Interactive UI/UX:</strong> Drag-and-drop physics-based categorization game and time-sensitive quiz
+          interface engineered with SwiftUI.</li>
+        <li><strong>Local Persistence:</strong> Offline-first architecture powered by Apple CoreData.</li>
+        <li><strong>Tech Stack:</strong> Swift, SwiftUI, Apple CoreML, CoreData, Vision Framework, Figma, Git</li>
+      </ul>
+      <div class="modal-links">
+        <a class="modal-link" href="https://github.com/caelum1121" target="_blank">GitHub Profile</a>
+        <span class="modal-link" onclick="closeModal('portfolioModalTrashIos')">Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: Commercial Event Ticketing System -->
+  <div id="portfolioModal1" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModal1')">&times;</span>
+      <img src="./assets/project-1.png" alt="Commercial Event Ticketing System" class="modal-img" />
+      <h2>Commercial Full-Stack Event Ticketing System (Genius Ticket)</h2>
+      <p><strong>Role:</strong> Full Stack Developer | <strong>Course:</strong> Web Programming Studio (COSC3060)</p>
+      <p>
+        Scalable commercial event ticketing platform featuring real-time seat reservation, shopping cart checkout, and
+        community discussion forums.
+      </p>
+      <ul>
+        <li><strong>ACID Transactions:</strong> Normalized relational database schema in MySQL with pessimistic locking
+          mechanisms to eliminate race conditions during high-concurrency booking.</li>
+        <li><strong>Secure RESTful APIs:</strong> Modular backend in Node.js/Express with JWT session authentication and
+          role-based access control (RBAC).</li>
+        <li><strong>Interactive Client:</strong> Dynamic seat selection map and real-time checkout flow built with
+          React.</li>
+        <li><strong>Tech Stack:</strong> React, Node.js, Express, MySQL, JWT Auth, RESTful APIs, Bootstrap, Material-UI
+        </li>
+      </ul>
+      <div class="modal-links">
+        <a class="modal-link" href="https://cosc3060-2024-final-project-team-genius-r4xi.onrender.com/"
+          target="_blank">Live Demo</a>
+        <span class="modal-link" onclick="closeModal('portfolioModal1')">Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: ETONG Corporate Website -->
+  <div id="portfolioModal2" class="custom-modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('portfolioModal2')">&times;</span>
+      <img src="./assets/project-2.png" alt="Business Website for ETONG" class="modal-img" />
+      <h2>Business Website for ETONG</h2>
+      <p><strong>Role:</strong> Lead Web Developer | <strong>Client:</strong> ETONG Commercial Enterprise</p>
+      <p>
+        Production corporate showcase website featuring a dynamic product catalog, multi-category routing, and
+        responsive customer inquiry forms.
+      </p>
+      <ul>
+        <li><strong>MVC Server Architecture:</strong> Clean Model-View-Controller pattern in Node.js/Express separating
+          business logic, routing, and dynamic data rendering.</li>
+        <li><strong>Modular Styling:</strong> Custom responsive styles authored in SCSS adhering to BEM conventions.
+        </li>
+        <li><strong>Performance Optimization:</strong> Sub-second page loads achieving lighthouse performance scores
+          above 90.</li>
+        <li><strong>Tech Stack:</strong> Node.js, Express, SCSS / SASS, JavaScript (ES6+), MVC Pattern</li>
+      </ul>
+      <div class="modal-links">
+        <a class="modal-link" href="https://e-tong.com" target="_blank">Live Demo</a>
+        <span class="modal-link" onclick="closeModal('portfolioModal2')">Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6: Student Time Management Solution -->
   <div id="portfolioModal4" class="custom-modal">
     <div class="modal-content">
       <span class="close-button" onclick="closeModal('portfolioModal4')">&times;</span>
+      <img src="./assets/project-4.jpg" alt="Student Time Management Solution" class="modal-img" />
       <h2>Student Time Management Solution</h2>
-      <p>An AI-powered time management solution designed for university students to optimize productivity and handle daily academic tasks efficiently.</p>
+      <p><strong>Role:</strong> Frontend & AI Developer | <strong>Event:</strong> NAVER Vietnam AI Hackathon 2025</p>
+      <p>
+        AI-powered productivity and schedule management solution designed for university students to optimize study
+        efficiency and daily task execution.
+      </p>
       <ul>
-        <li><strong>Frontend:</strong> React 18 + TypeScript + Vite</li>
-        <li><strong>Styling:</strong> Modern CSS3 with Flexbox/Grid + Custom Animations</li>
-        <li><strong>State Management:</strong> React Hooks (useState, useEffect, useRef)</li>
-        <li><strong>Storage:</strong> LocalStorage with JSON/CSV import/export</li>
-        <li><strong>AI Features:</strong> Smart Task Suggestions, Time Estimation, Productivity Analysis</li>
-        <li><strong>Deployment:</strong> Vercel / Netlify with CI/CD</li>
-        <li><strong>Hackathon:</strong> NAVER Vietnam AI Hackathon 2025</li>
-        <li><strong>Developer:</strong> Caelum1121</li>
+        <li><strong>Frontend Architecture:</strong> React 18, TypeScript, Vite, and modern CSS3 Grid/Flexbox layouts.
+        </li>
+        <li><strong>AI Features:</strong> Smart task suggestions, automated time estimation, and productivity analysis.
+        </li>
+        <li><strong>State & Data:</strong> Full CRUD operations, multi-view calendar & analytics, and LocalStorage data
+          import/export.</li>
+        <li><strong>Tech Stack:</strong> React 18, TypeScript, Vite, CSS3, Vercel, Netlify CI/CD</li>
       </ul>
-      <p>Supports full CRUD operations, multiple views (List, Calendar, Analytics, AI Assistant, Data Manager, Debug), advanced analytics, and responsive design for all devices.</p>
       <div class="modal-links">
-        <a href="https://github.com/Caelum1121/student-time-management-app.git" target="_blank">GitHub Repo</a> |
-        <span>Live Demo: Coming Soon</span>
+        <a class="modal-link" href="https://student-time-management-app-beta.vercel.app/" target="_blank">Live Demo</a>
+        <span class="modal-link" onclick="closeModal('portfolioModal4')">Close</span>
       </div>
-      <span class="modal-link" onclick="closeModal('portfolioModal4')">Close</span>
     </div>
   </div>
+
   <script src="script.js"></script>
+</body>
 
-
-  
 </html>
