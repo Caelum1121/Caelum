@@ -251,6 +251,7 @@ section {
 
 .btn-color-1:hover {
   background: rgb(0, 0, 0);
+  color: white;
 }
 
 .btn-color-2 {
@@ -426,6 +427,14 @@ article .icon {
 .project-btn {
   color: black;
   border-color: rgb(163, 163, 163);
+}
+
+.project-btn.btn-color-1 {
+  color: white !important;
+}
+
+.project-btn.btn-color-1:hover {
+  color: white !important;
 }
 
 .portfolio-link {
