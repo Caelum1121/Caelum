@@ -6,13 +6,12 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Caelum Chang | Software Developer &amp; Systems Architect</title>
-  <link rel="icon" type="image/png" href="./assets/Caelum's Logo.png" />
+  <link rel="icon" type="image/jpeg" href="./assets/caelum-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -54,11 +53,16 @@
         <div class="tray-col tray-legend">
           <div class="legend-heading">BOARD LEGEND</div>
           <ul class="legend-list">
-            <li><button type="button" class="legend-item" data-modal="modal-about"><span class="idx">#01</span><span class="name">About Me</span><span class="cat">Bio</span></button></li>
-            <li><button type="button" class="legend-item" data-action="open-works"><span class="idx">#02</span><span class="name">Selected Works</span><span class="cat">Works</span></button></li>
-            <li><button type="button" class="legend-item" data-modal="modal-profile"><span class="idx">#03</span><span class="name">Profile ID</span><span class="cat">RMIT IT</span></button></li>
-            <li><button type="button" class="legend-item" data-modal="modal-skills"><span class="idx">#04</span><span class="name">Skills</span><span class="cat">Stack</span></button></li>
-            <li><button type="button" class="legend-item" data-modal="modal-contact"><span class="idx">#05</span><span class="name">Contact</span><span class="cat">Connect</span></button></li>
+            <li><button type="button" class="legend-item" data-modal="modal-about"><span class="idx">#01</span><span
+                  class="name">About Me</span><span class="cat">Bio</span></button></li>
+            <li><button type="button" class="legend-item" data-action="open-works"><span class="idx">#02</span><span
+                  class="name">Selected Works</span><span class="cat">Works</span></button></li>
+            <li><button type="button" class="legend-item" data-modal="modal-profile"><span class="idx">#03</span><span
+                  class="name">Profile ID</span><span class="cat">RMIT IT</span></button></li>
+            <li><button type="button" class="legend-item" data-modal="modal-skills"><span class="idx">#04</span><span
+                  class="name">Skills</span><span class="cat">Stack</span></button></li>
+            <li><button type="button" class="legend-item" data-modal="modal-contact"><span class="idx">#05</span><span
+                  class="name">Contact</span><span class="cat">Connect</span></button></li>
           </ul>
         </div>
 
@@ -76,12 +80,8 @@
       <section class="pegboard-surface" aria-label="Interactive Portfolio Pegboard">
 
         <!-- TOP-LEFT: 05 AIRMAIL POSTCARD (CONTACT) -->
-        <button
-          type="button"
-          class="peg-item item-contact-card"
-          data-modal="modal-contact"
-          aria-label="Open 05 Contact"
-        >
+        <button type="button" class="peg-item item-contact-card" data-modal="modal-contact"
+          aria-label="Open 05 Contact">
           <div class="ball-chain chain-short" aria-hidden="true"></div>
           <div class="airmail-card">
             <div class="airmail-border">
@@ -111,12 +111,8 @@
         </button>
 
         <!-- BOTTOM-LEFT: 03 STAFF ID BADGE (PROFILE & EDUCATION) -->
-        <button
-          type="button"
-          class="peg-item item-profile-badge"
-          data-modal="modal-profile"
-          aria-label="Open 03 Profile and Education"
-        >
+        <button type="button" class="peg-item item-profile-badge" data-modal="modal-profile"
+          aria-label="Open 03 Profile and Education">
           <div class="lanyard-clip" aria-hidden="true"></div>
           <div class="id-badge-holder">
             <div class="id-slot"></div>
@@ -141,56 +137,63 @@
           </div>
         </button>
 
-        <!-- CENTER: 02 FROSTED PVC SLEEVE (SELECTED WORKS) -->
-        <button
-          type="button"
-          class="peg-item item-works-sleeve"
-          data-action="open-works"
-          aria-label="Open 02 Selected Works"
-        >
-          <div class="sleeve-hooks" aria-hidden="true">
-            <span class="peg-hook"></span>
-            <span class="peg-hook"></span>
+        <!-- CENTER: 02 THERMAL RECEIPT / INVOICE (SELECTED WORKS) -->
+        <button type="button" class="peg-item item-works-sleeve" data-action="open-works"
+          aria-label="Open 02 Selected Works">
+          <div class="receipt-clip" aria-hidden="true">
+            <span class="clip-hole"></span>
           </div>
-          <div class="pvc-sleeve">
-            <div class="sleeve-grommet g-tl"></div>
-            <div class="sleeve-grommet g-tr"></div>
-            <div class="sleeve-inner-card">
-              <div class="sleeve-left">
-                <div class="sleeve-top-meta">
-                  <span class="sleeve-num">02</span>
-                  <span class="sleeve-tag">PORTFOLIO / 2024–2026</span>
+          <div class="receipt-paper">
+            <div class="receipt-edge receipt-edge-top" aria-hidden="true"></div>
+            <div class="receipt-body">
+              <div class="receipt-header">
+                <div class="receipt-brand">CAELUM CHANG</div>
+                <div class="receipt-sub">WORK RECEIPT / 作品發票</div>
+                <div class="receipt-meta-row">
+                  <span>NO. 02-WORKS</span>
+                  <span>2024–2026</span>
                 </div>
-                <h2 class="sleeve-title">SELECTED<br />WORKS</h2>
-                <ul class="sleeve-index">
-                  <li><span>01</span> Digital Product Passport</li>
-                  <li><span>02</span> K3s &amp; Jenkins CI/CD</li>
-                  <li><span>03</span> TRASH! CoreML iOS</li>
-                  <li><span>04</span> Genius Ticketing</li>
-                  <li><span>05</span> ETONG Corporate</li>
-                  <li><span>06</span> AI Time Management</li>
-                </ul>
               </div>
-              <div class="sleeve-right">
-                <div class="sleeve-preview-grid">
-                  <img src="./assets/project-digital-passport.png" alt="Digital Product Passport" />
-                  <img src="./assets/project-devops.png" alt="DevOps Kubernetes" />
-                  <img src="./assets/project-trash-ios.png" alt="TRASH iOS" />
-                  <img src="./assets/project-1.png" alt="Genius Ticket" />
-                </div>
-                <div class="sleeve-cta">OPEN WORKS &rarr;</div>
+
+              <div class="receipt-divider"></div>
+
+              <div class="receipt-col-head">
+                <span>ITEM / PROJECT</span>
+                <span>STACK</span>
               </div>
+
+              <ul class="receipt-items">
+                <li><span>01 Digital Passport</span><span>AWS / AI</span></li>
+                <li><span>02 K3s &amp; Jenkins</span><span>DEVOPS</span></li>
+                <li><span>03 TRASH! CoreML</span><span>iOS / ML</span></li>
+                <li><span>04 Genius Ticket</span><span>REACT</span></li>
+                <li><span>05 ETONG Web</span><span>NODE.JS</span></li>
+                <li><span>06 AI Time Mgmt</span><span>TS / VITE</span></li>
+              </ul>
+
+              <div class="receipt-divider"></div>
+
+              <div class="receipt-total-row">
+                <span>TOTAL SHIPPED</span>
+                <span>06 WORKS</span>
+              </div>
+
+              <div class="receipt-thumb-row">
+                <img src="./assets/project-digital-passport.png" alt="Digital Product Passport" />
+                <img src="./assets/project-devops.png" alt="DevOps Kubernetes" />
+                <img src="./assets/project-trash-ios.png" alt="TRASH iOS" />
+                <img src="./assets/project-1.png" alt="Genius Ticket" />
+              </div>
+
+              <div class="receipt-barcode" aria-hidden="true"></div>
+              <div class="receipt-cta">THANK YOU &bull; OPEN WORKS &rarr;</div>
             </div>
+            <div class="receipt-edge receipt-edge-bottom" aria-hidden="true"></div>
           </div>
         </button>
 
         <!-- TOP-RIGHT: 01 YELLOW LUGGAGE TAG + KEY (ABOUT ME) -->
-        <button
-          type="button"
-          class="peg-item item-about-tag"
-          data-modal="modal-about"
-          aria-label="Open 01 About Me"
-        >
+        <button type="button" class="peg-item item-about-tag" data-modal="modal-about" aria-label="Open 01 About Me">
           <div class="hardware-keyring">
             <span class="ring-circle"></span>
             <span class="metal-key" aria-hidden="true">
@@ -207,7 +210,7 @@
             <div class="tag-divider"></div>
             <div class="tag-body">
               <p class="tag-name">Caelum Chang</p>
-              <p class="tag-role">2+ yrs Software &amp; Cloud</p>
+              <p class="tag-role">3+ yrs Software &amp; Cloud</p>
               <p class="tag-mini">Self-Healing Systems &bull; AI4SE</p>
             </div>
             <div class="tag-footer">
@@ -218,12 +221,7 @@
         </button>
 
         <!-- BOTTOM-RIGHT: 04 METALLIC KEY (SKILLS) -->
-        <button
-          type="button"
-          class="peg-item item-skills-fob"
-          data-modal="modal-skills"
-          aria-label="Open 04 Skills"
-        >
+        <button type="button" class="peg-item item-skills-fob" data-modal="modal-skills" aria-label="Open 04 Skills">
           <div class="ball-chain" aria-hidden="true"></div>
           <div class="skills-key">
             <div class="skills-key-bow">
@@ -368,7 +366,8 @@
             </li>
           </ul>
           <div class="about-card-actions">
-            <a class="modal-btn primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Download CV &nearr;</a>
+            <a class="modal-btn primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Download CV
+              &nearr;</a>
             <button type="button" class="modal-btn" data-close-modal data-action="open-works">View Works &rarr;</button>
           </div>
         </div>
@@ -397,12 +396,13 @@
         </div>
         <div class="profile-block">
           <h3>EXPERIENCE</h3>
-          <p class="pb-title">2+ Years</p>
+          <p class="pb-title">3+ Years</p>
           <p class="pb-sub">Software Engineering, Cloud Infrastructure &amp; DevOps Automation</p>
         </div>
       </div>
       <div class="profile-card-footer">
-        <a class="modal-btn primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Open Full Resume (PDF) &nearr;</a>
+        <a class="modal-btn primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Open Full Resume (PDF)
+          &nearr;</a>
         <a class="modal-btn" href="https://github.com/caelum1121" target="_blank" rel="noopener">GitHub &nearr;</a>
       </div>
     </div>
@@ -478,7 +478,8 @@
           <div class="strip-body">
             <div class="strip-ornament">OPEN SOURCE REPOSITORY</div>
             <div class="strip-main">github.com/caelum1121</div>
-            <a class="strip-cta" href="https://github.com/caelum1121" target="_blank" rel="noopener">OPEN GITHUB &nearr;</a>
+            <a class="strip-cta" href="https://github.com/caelum1121" target="_blank" rel="noopener">OPEN GITHUB
+              &nearr;</a>
           </div>
         </div>
         <div class="postage-strip" tabindex="0">

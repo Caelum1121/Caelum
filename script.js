@@ -56,7 +56,7 @@ const PROJECTS = [
       "Kubernetes (K3s) orchestration with Ingress routing, liveness probes, self-healing pod recovery, and Prometheus observability."
     ],
     links: [
-      { label: "GitHub Profile", url: "https://github.com/caelum1121" }
+      { label: "GitHub Repository", url: "https://github.com/Caelum1121/cosc2767-devops-project" }
     ]
   },
   {
@@ -83,7 +83,7 @@ const PROJECTS = [
       "Offline-first local persistence powered by Apple CoreData."
     ],
     links: [
-      { label: "GitHub Profile", url: "https://github.com/caelum1121" }
+      { label: "GitHub Repository", url: "https://github.com/Caelum1121/trash-ios-app" }
     ]
   },
   {
