@@ -1,671 +1,548 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<!-- HEAD -->
-
 <head>
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Caelum Chang | Software Developer & Systems Architect</title>
+  <title>Caelum Chang | Software Developer &amp; Systems Architect</title>
+  <link rel="icon" type="image/png" href="./assets/Caelum's Logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="mediaqueries.css" />
-  <link rel="icon" type="image/x-icon" href="./assets/Caelum's Logo.png">
-  <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
 </head>
 
 <body>
-
-  <!-- NAV -->
-  <nav id="desktop-nav">
-    <div class="logo">Caelum Chang</div>
-    <div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- HAMBURGER-NAV -->
-  <nav id="hamburger-nav">
-    <div class="logo">Caelum Chang</div>
-    <div class="hamburger-menu">
-      <div class="hamburger-icon" onclick="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
+  <!-- LOADING OVERLAY -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-pegboard">
+      <div class="loader-center">
+        <div class="loader-brand">CAELUM<span class="loader-x">&times;</span>CHANG</div>
+        <div class="loader-sub">SYSTEMS &amp; SOFTWARE</div>
       </div>
-      <div class="menu-links">
-        <li><a href="#about" onclick="toggleMenu()">About</a></li>
-        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      <div class="loader-progress-wrap">
+        <span id="loader-percent" class="loader-percent">0%</span>
       </div>
     </div>
-  </nav>
+  </div>
 
-  <!-- PROFILE SECTION -->
-  <section id="profile">
-    <div class="section__pic-container">
-      <img src="./assets/profile-pic.png" alt="Chang Fang Cih's profile picture" />
-    </div>
+  <!-- =========================================================
+       VIEW 1: INTERACTIVE PEGBOARD (MATCHING SAMPLE LAYOUT)
+       ========================================================= -->
+  <main id="board-view" class="board-view active-view">
+    <div class="pegboard-frame">
 
-    <div class="section__text">
-      <p class="section__text__p1">Hello, I'm</p>
-      <h1 class="title">Caelum Chang</h1>
-      <p class="section__text__p2">Software Developer</p>
-
-      <div class="btn-container">
-        <button class="btn btn-color-2" onclick="window.open('./assets/resume.pdf')">
-          Download CV
-        </button>
-        <button class="btn btn-color-1" onclick="location.href='./#contact'">
-          Contact Info
-        </button>
-      </div>
-
-      <div id="socials-container">
-        <img src="./assets/github.png" alt="My Github profile" class="icon"
-          onclick="window.open('https://github.com/caelum1121', '_blank')" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT SECTION -->
-  <section id="about">
-    <p class="section__text__p1">Get To Know More</p>
-    <h1 class="title">About Me</h1>
-
-    <!-- ABOUT PHOTO -->
-    <div class="section-container">
-      <div class="section__pic-container">
-        <img src="./assets/about-pic.jpg" alt="Profile picture" class="about-pic" />
-      </div>
-
-      <div class="about-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <img src="./assets/experience.png" alt="Experience icon" class="icon" />
-            <h3>Experience</h3>
-            <p>2+ years <br />Software & Cloud Systems</p>
+      <!-- TOP RECESSED HEADER TRAY -->
+      <header class="board-header-tray">
+        <div class="tray-col tray-identity">
+          <div class="tray-brand-block">
+            <span class="tray-brand">CAELUM CHANG</span>
+            <span class="tray-sub">SOFTWARE &amp; CLOUD SYSTEMS</span>
           </div>
-
-          <div class="details-container">
-            <img src="./assets/education.png" alt="Education icon" class="icon" />
-            <h3>Education</h3>
-            <p>RMIT University Vietnam <br />Bachelor of IT (Enterprise Systems)</p>
+          <div class="tray-motto-block">
+            <span class="tray-motto-label">WHY NOT MORE</span>
+            <button type="button" class="tray-text-link" data-action="open-works">
+              WORKS ARCHIVE &rarr;
+            </button>
           </div>
         </div>
 
-        <div class="text-container">
-          <p>
-            - 🔭 Focused on <b>Intelligent Software Engineering & Highly Available Self-Healing Systems</b> <br>
-            - 🌱 Actively exploring <b>Cloud-Native Architectures, Autonomous Pod Recovery, and AI4SE</b> <br>
-            - 💬 Ask me about <b>AWS Cloud, Kubernetes, Microservices, React, Node.js, Swift, and CI/CD Pipelines</b>
-            <br>
-            - 📫 How to reach me: <a href="mailto:caelumz1121@gmail.com">caelumz1121@gmail.com</a> <br>
-            - ⚡ Vision: <b>Bridging academic systems research with large-scale industrial software deployment.</b>
+        <div class="tray-col tray-legend">
+          <div class="legend-heading">BOARD LEGEND</div>
+          <ul class="legend-list">
+            <li><button type="button" class="legend-item" data-modal="modal-about"><span class="idx">#01</span><span class="name">About Me</span><span class="cat">Bio</span></button></li>
+            <li><button type="button" class="legend-item" data-action="open-works"><span class="idx">#02</span><span class="name">Selected Works</span><span class="cat">Works</span></button></li>
+            <li><button type="button" class="legend-item" data-modal="modal-profile"><span class="idx">#03</span><span class="name">Profile ID</span><span class="cat">RMIT IT</span></button></li>
+            <li><button type="button" class="legend-item" data-modal="modal-skills"><span class="idx">#04</span><span class="name">Skills</span><span class="cat">Stack</span></button></li>
+            <li><button type="button" class="legend-item" data-modal="modal-contact"><span class="idx">#05</span><span class="name">Contact</span><span class="cat">Connect</span></button></li>
+          </ul>
+        </div>
+
+        <div class="tray-col tray-statement">
+          <div class="statement-meta">SYSTEMS / CLOUD / AI4SE</div>
+          <h1 class="statement-headline">
+            SYSTEMS/OBJECTS<br />
+            CLOUD &amp;<br />
+            SOFTWARE SYSTEMS.
+          </h1>
+        </div>
+      </header>
+
+      <!-- PERFORATED PEGBOARD CANVAS -->
+      <section class="pegboard-surface" aria-label="Interactive Portfolio Pegboard">
+
+        <!-- TOP-LEFT: 05 AIRMAIL POSTCARD (CONTACT) -->
+        <button
+          type="button"
+          class="peg-item item-contact-card"
+          data-modal="modal-contact"
+          aria-label="Open 05 Contact"
+        >
+          <div class="ball-chain chain-short" aria-hidden="true"></div>
+          <div class="airmail-card">
+            <div class="airmail-border">
+              <div class="airmail-inner">
+                <div class="airmail-top">
+                  <div>
+                    <span class="airmail-num">05</span>
+                    <span class="airmail-title">CONTACT</span>
+                  </div>
+                  <div class="airmail-stamp">
+                    <span>AIR</span>
+                    <span>MAIL</span>
+                  </div>
+                </div>
+                <div class="airmail-lines">
+                  <p>caelumz1121@gmail.com</p>
+                  <p>github.com/caelum1121</p>
+                  <p>Available Worldwide</p>
+                </div>
+                <div class="airmail-bottom">
+                  <span>PAR AVION</span>
+                  <span>OPEN &rarr;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </button>
+
+        <!-- BOTTOM-LEFT: 03 STAFF ID BADGE (PROFILE & EDUCATION) -->
+        <button
+          type="button"
+          class="peg-item item-profile-badge"
+          data-modal="modal-profile"
+          aria-label="Open 03 Profile and Education"
+        >
+          <div class="lanyard-clip" aria-hidden="true"></div>
+          <div class="id-badge-holder">
+            <div class="id-slot"></div>
+            <div class="id-card">
+              <div class="id-header">
+                <span class="id-num">03</span>
+                <span class="id-dept">PROFILE ID</span>
+              </div>
+              <div class="id-main">
+                <div class="id-photo">
+                  <img src="./assets/profile-pic.jpg" alt="Caelum Chang" />
+                </div>
+                <div class="id-info">
+                  <div class="id-name">CAELUM CHANG</div>
+                  <div class="id-cn">張芳慈</div>
+                  <div class="id-school">RMIT University</div>
+                  <div class="id-degree">B.IT (Enterprise Sys)</div>
+                </div>
+              </div>
+              <div class="id-barcode" aria-hidden="true"></div>
+            </div>
+          </div>
+        </button>
+
+        <!-- CENTER: 02 FROSTED PVC SLEEVE (SELECTED WORKS) -->
+        <button
+          type="button"
+          class="peg-item item-works-sleeve"
+          data-action="open-works"
+          aria-label="Open 02 Selected Works"
+        >
+          <div class="sleeve-hooks" aria-hidden="true">
+            <span class="peg-hook"></span>
+            <span class="peg-hook"></span>
+          </div>
+          <div class="pvc-sleeve">
+            <div class="sleeve-grommet g-tl"></div>
+            <div class="sleeve-grommet g-tr"></div>
+            <div class="sleeve-inner-card">
+              <div class="sleeve-left">
+                <div class="sleeve-top-meta">
+                  <span class="sleeve-num">02</span>
+                  <span class="sleeve-tag">PORTFOLIO / 2024–2026</span>
+                </div>
+                <h2 class="sleeve-title">SELECTED<br />WORKS</h2>
+                <ul class="sleeve-index">
+                  <li><span>01</span> Digital Product Passport</li>
+                  <li><span>02</span> K3s &amp; Jenkins CI/CD</li>
+                  <li><span>03</span> TRASH! CoreML iOS</li>
+                  <li><span>04</span> Genius Ticketing</li>
+                  <li><span>05</span> ETONG Corporate</li>
+                  <li><span>06</span> AI Time Management</li>
+                </ul>
+              </div>
+              <div class="sleeve-right">
+                <div class="sleeve-preview-grid">
+                  <img src="./assets/project-digital-passport.png" alt="Digital Product Passport" />
+                  <img src="./assets/project-devops.png" alt="DevOps Kubernetes" />
+                  <img src="./assets/project-trash-ios.png" alt="TRASH iOS" />
+                  <img src="./assets/project-1.png" alt="Genius Ticket" />
+                </div>
+                <div class="sleeve-cta">OPEN WORKS &rarr;</div>
+              </div>
+            </div>
+          </div>
+        </button>
+
+        <!-- TOP-RIGHT: 01 YELLOW LUGGAGE TAG + KEY (ABOUT ME) -->
+        <button
+          type="button"
+          class="peg-item item-about-tag"
+          data-modal="modal-about"
+          aria-label="Open 01 About Me"
+        >
+          <div class="hardware-keyring">
+            <span class="ring-circle"></span>
+            <span class="metal-key" aria-hidden="true">
+              <span class="key-head"></span>
+              <span class="key-blade"></span>
+            </span>
+          </div>
+          <div class="luggage-tag">
+            <div class="tag-eyelet"></div>
+            <div class="tag-header">
+              <span class="tag-num">01</span>
+              <span class="tag-label">ABOUT ME</span>
+            </div>
+            <div class="tag-divider"></div>
+            <div class="tag-body">
+              <p class="tag-name">Caelum Chang</p>
+              <p class="tag-role">2+ yrs Software &amp; Cloud</p>
+              <p class="tag-mini">Self-Healing Systems &bull; AI4SE</p>
+            </div>
+            <div class="tag-footer">
+              <span>CLICK TO READ</span>
+              <span>&rarr;</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- BOTTOM-RIGHT: 04 METALLIC KEY (SKILLS) -->
+        <button
+          type="button"
+          class="peg-item item-skills-fob"
+          data-modal="modal-skills"
+          aria-label="Open 04 Skills"
+        >
+          <div class="ball-chain" aria-hidden="true"></div>
+          <div class="skills-key">
+            <div class="skills-key-bow">
+              <div class="key-bow-hole"></div>
+              <div class="key-bow-text">
+                <span class="fob-num">04</span>
+                <span class="fob-title">SKILLS</span>
+                <span class="fob-sub">16+ STACK</span>
+              </div>
+            </div>
+            <div class="skills-key-collar" aria-hidden="true"></div>
+            <div class="skills-key-blade" aria-hidden="true">
+              <span class="blade-groove"></span>
+            </div>
+          </div>
+        </button>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       VIEW 2: SCROLLABLE WORKS ARCHIVE & EDITORIAL SHOWCASE
+       ========================================================= -->
+  <section id="works-view" class="works-view" aria-hidden="true">
+    <header class="works-topbar">
+      <button type="button" class="works-logo-btn" data-action="open-board">
+        CAELUM CHANG
+      </button>
+      <nav class="works-nav" aria-label="Archive navigation">
+        <button type="button" class="works-nav-link active" data-scroll-top>Works</button>
+        <button type="button" class="works-nav-link" data-modal="modal-about">About</button>
+        <button type="button" class="works-nav-link" data-modal="modal-skills">Skills</button>
+        <button type="button" class="works-nav-link" data-action="open-board">&larr; Board</button>
+      </nav>
+      <div class="works-email-top">
+        <a href="mailto:caelumz1121@gmail.com">caelumz1121@gmail.com</a>
+      </div>
+    </header>
+
+    <!-- HERO EDITORIAL STATEMENT -->
+    <div class="works-hero">
+      <div class="works-hero-kicker">CAELUM CHANG (張芳慈)</div>
+      <p class="works-hero-statement">
+        a software developer &amp; systems architect exploring
+        <strong>cloud-native infrastructure</strong>, <strong>self-healing systems</strong>,
+        <strong>AI-driven engineering</strong>, and interactive software.
+      </p>
+      <div class="works-scroll-hint">SCROLL TO EXPLORE PROJECTS &darr;</div>
+    </div>
+
+    <!-- QUICK INDEX TABLE (WITH HOVER PREVIEW) -->
+    <div class="works-table-wrap">
+      <div class="works-table-head">
+        <span>YEAR</span>
+        <span>PROJECT</span>
+        <span>DOMAIN</span>
+        <span>PRIMARY STACK</span>
+      </div>
+      <div id="works-list" class="works-list"></div>
+    </div>
+
+    <!-- SCROLLABLE FULL EDITORIAL PROJECT SHOWCASE -->
+    <div id="works-showcase" class="works-showcase">
+      <div class="showcase-section-header">
+        <span>SELECTED CASE STUDIES</span>
+        <span>01 — 06</span>
+      </div>
+      <div id="works-cards-stream" class="works-cards-stream">
+        <!-- Populated by JS for smooth page scrolling -->
+      </div>
+    </div>
+
+    <!-- Floating hover preview image on desktop -->
+    <div id="works-hover-preview" class="works-hover-preview" aria-hidden="true">
+      <img id="works-hover-img" src="" alt="" />
+    </div>
+
+    <footer class="works-footer">
+      <div class="footer-col">
+        <p>Designing Systems</p>
+        <p>Building Cloud Infrastructure</p>
+        <p>Shipping Full-Stack Apps</p>
+      </div>
+      <div class="footer-col">
+        <p>RMIT University Vietnam</p>
+        <p>Available Worldwide</p>
+      </div>
+      <div class="footer-col footer-links">
+        <a href="https://github.com/caelum1121" target="_blank" rel="noopener">GitHub &nearr;</a>
+        <a href="mailto:caelumz1121@gmail.com">Email &nearr;</a>
+        <a href="./assets/resume.pdf" target="_blank" rel="noopener">Resume PDF &nearr;</a>
+      </div>
+      <div class="footer-col footer-copy">
+        <p>CAELUM CHANG &copy; 2026</p>
+        <p>All Rights Reserved</p>
+      </div>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       MODALS
+       ========================================================= -->
+
+  <!-- MODAL 01: ABOUT ME (Dark Card with Ochre Angled Panel) -->
+  <div id="modal-about" class="peg-modal" role="dialog" aria-modal="true" aria-labelledby="modal-about-title">
+    <div class="peg-modal-backdrop" data-close-modal></div>
+    <div class="peg-modal-dialog modal-about-card">
+      <button type="button" class="modal-close-btn" data-close-modal aria-label="Close">&times;</button>
+      <div class="about-card-grid">
+        <div class="about-card-accent">
+          <div class="about-accent-label">01 / ABOUT ME</div>
+          <div class="about-photo-frame">
+            <img src="./assets/about-pic.jpg" alt="Caelum Chang" />
+          </div>
+          <div class="about-accent-stat">
+            <span>2+ YEARS</span>
+            <small>Software &amp; Cloud Systems</small>
+          </div>
+        </div>
+        <div class="about-card-body">
+          <h2 id="modal-about-title">ABOUT ME / 個人簡介</h2>
+          <p class="about-lead">
+            Bridging academic systems research with large-scale industrial software deployment.
           </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Arrow -->
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
-  </section>
-
-  <!-- EXPERIENCE SECTION -->
-  <section id="experience">
-    <p class="section__text__p1">Explore My</p>
-    <h1 class="title">Experience & Skills</h1>
-
-    <div class="experience-details-container">
-      <div class="about-containers">
-
-        <!-- Software Engineering -->
-        <div class="details-container">
-          <h2 class="experience-sub-title">Software Engineering</h2>
-          <div class="article-container">
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Java</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>JavaScript / TS</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Python</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>React / Next.js</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Node / Express</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Swift / SwiftUI</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>SQL / MySQL</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>RESTful APIs</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
+          <ul class="about-bullets">
+            <li>
+              <span class="bullet-k">FOCUS</span>
+              <span>Intelligent Software Engineering &amp; Highly Available Self-Healing Systems</span>
+            </li>
+            <li>
+              <span class="bullet-k">EXPLORING</span>
+              <span>Cloud-Native Architectures, Autonomous Pod Recovery, and AI4SE</span>
+            </li>
+            <li>
+              <span class="bullet-k">STACK</span>
+              <span>AWS Cloud, Kubernetes (K3s), Microservices, React, Node.js, Swift, CI/CD Pipelines</span>
+            </li>
+            <li>
+              <span class="bullet-k">CONTACT</span>
+              <a href="mailto:caelumz1121@gmail.com">caelumz1121@gmail.com</a>
+            </li>
+          </ul>
+          <div class="about-card-actions">
+            <a class="modal-btn primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Download CV &nearr;</a>
+            <button type="button" class="modal-btn" data-close-modal data-action="open-works">View Works &rarr;</button>
           </div>
         </div>
-
-        <!-- Cloud, DevOps & Infrastructure -->
-        <div class="details-container">
-          <h2 class="experience-sub-title">Cloud & Infrastructure</h2>
-          <div class="article-container">
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>AWS Cloud</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Kubernetes (K3s)</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Docker</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Jenkins CI/CD</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Ansible</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Prometheus</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>Git / GitHub</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-              <div>
-                <h3>DynamoDB</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Arrow -->
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
-  </section>
-
-  <!-- PROJECT SECTION -->
-  <section id="projects">
-    <p class="section__text__p1">Browse My Recent</p>
-    <h1 class="title">Projects</h1>
-
-    <div class="experience-details-container">
-      <div class="about-containers">
-
-        <!-- Project 1: Digital Passport (Neax Capstone) -->
-        <div class="details-container color-container">
-          <div class="article-container">
-            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModalDigitalPassport')">
-              <div class="portfolio-hover">
-                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
-              </div>
-              <img src="./assets/project-digital-passport.png"
-                alt="Digital Product Passport & IoT Traceability Platform" class="project-img" />
-            </a>
-          </div>
-          <h2 class="experience-sub-title project-title">Digital Product Passport & IoT Traceability Platform</h2>
-          <div class="project-tags">
-            <span class="tag-pill">AWS (EC2/Lambda)</span>
-            <span class="tag-pill">Polygon Blockchain</span>
-            <span class="tag-pill">Isolation Forest AI</span>
-            <span class="tag-pill">RDS PostgreSQL</span>
-            <span class="tag-pill">IoT & OCR</span>
-            <span class="tag-pill">UFLPA Compliance</span>
-          </div>
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModalDigitalPassport')">
-              Details
-            </button>
-            <button class="btn btn-color-1 project-btn"
-              onclick="window.open('https://www.rmitvn-showcase.com/thetrailblazers', '_blank')">
-              Showcase
-            </button>
-          </div>
-        </div>
-
-        <!-- Project 2: DevOps CI/CD & Kubernetes -->
-        <div class="details-container color-container">
-          <div class="article-container">
-            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModalDevOps')">
-              <div class="portfolio-hover">
-                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
-              </div>
-              <img src="./assets/project-devops.png" alt="Cloud-Native CI/CD & Kubernetes Infrastructure"
-                class="project-img" />
-            </a>
-          </div>
-          <h2 class="experience-sub-title project-title">Automated Cloud-Native CI/CD & Kubernetes Infrastructure</h2>
-          <div class="project-tags">
-            <span class="tag-pill">Jenkins</span>
-            <span class="tag-pill">Kubernetes K3s</span>
-            <span class="tag-pill">Docker</span>
-            <span class="tag-pill">Ansible</span>
-            <span class="tag-pill">Prometheus</span>
-          </div>
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModalDevOps')">
-              Details
-            </button>
-          </div>
-        </div>
-
-        <!-- Project 3: TRASH! iOS CoreML App -->
-        <div class="details-container color-container">
-          <div class="article-container">
-            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModalTrashIos')">
-              <div class="portfolio-hover">
-                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
-              </div>
-              <img src="./assets/project-trash-ios.png" alt="TRASH! Gamified Waste Sorting iOS App"
-                class="project-img" />
-            </a>
-          </div>
-          <h2 class="experience-sub-title project-title">TRASH! – Gamified Waste Sorting iOS App</h2>
-          <div class="project-tags">
-            <span class="tag-pill">Swift</span>
-            <span class="tag-pill">SwiftUI</span>
-            <span class="tag-pill">Apple CoreML</span>
-            <span class="tag-pill">CoreData</span>
-            <span class="tag-pill">Vision</span>
-          </div>
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModalTrashIos')">
-              Details
-            </button>
-            <button class="btn btn-color-1 project-btn"
-              onclick="window.open('https://github.com/caelum1121', '_blank')">
-              GitHub
-            </button>
-          </div>
-        </div>
-
-        <!-- Project 4: Commercial Event Ticketing System -->
-        <div class="details-container color-container">
-          <div class="article-container">
-            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModal1')">
-              <div class="portfolio-hover">
-                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
-              </div>
-              <img src="./assets/project-1.png" alt="Commercial Event Ticketing System" class="project-img" />
-            </a>
-          </div>
-          <h2 class="experience-sub-title project-title">Commercial Full-Stack Event Ticketing System</h2>
-          <div class="project-tags">
-            <span class="tag-pill">React</span>
-            <span class="tag-pill">Node.js</span>
-            <span class="tag-pill">Express</span>
-            <span class="tag-pill">MySQL ACID</span>
-            <span class="tag-pill">REST APIs</span>
-          </div>
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModal1')">
-              Details
-            </button>
-            <button class="btn btn-color-1 project-btn"
-              onclick="window.open('https://cosc3060-2024-final-project-team-genius-r4xi.onrender.com/', '_blank')">
-              Live Demo
-            </button>
-          </div>
-        </div>
-
-        <!-- Project 5: ETONG Commercial Website -->
-        <div class="details-container color-container">
-          <div class="article-container">
-            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModal2')">
-              <div class="portfolio-hover">
-                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
-              </div>
-              <img src="./assets/project-2.png" alt="Business Website for ETONG" class="project-img" />
-            </a>
-          </div>
-          <h2 class="experience-sub-title project-title">Corporate Commercial Showcase for ETONG</h2>
-          <div class="project-tags">
-            <span class="tag-pill">Node.js</span>
-            <span class="tag-pill">Express</span>
-            <span class="tag-pill">SCSS / BEM</span>
-            <span class="tag-pill">MVC Pattern</span>
-            <span class="tag-pill">Production</span>
-          </div>
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModal2')">
-              Details
-            </button>
-            <button class="btn btn-color-1 project-btn" onclick="window.open('https://etong.onrender.com/', '_blank')">
-              Live Demo
-            </button>
-          </div>
-        </div>
-
-        <!-- Project 6: Student Time Management Solution -->
-        <div class="details-container color-container">
-          <div class="article-container">
-            <a class="portfolio-link" href="javascript:void(0)" onclick="openModal('portfolioModal4')">
-              <div class="portfolio-hover">
-                <div class="portfolio-hover-content"><i class="fas fa-search-plus fa-3x"></i></div>
-              </div>
-              <img src="./assets/project-4.jpg" alt="Student Time Management Solution" class="project-img" />
-            </a>
-          </div>
-          <h2 class="experience-sub-title project-title">Student Time Management Solution (AI Hackathon)</h2>
-          <div class="project-tags">
-            <span class="tag-pill">React 18</span>
-            <span class="tag-pill">TypeScript</span>
-            <span class="tag-pill">Vite</span>
-            <span class="tag-pill">AI Suggestions</span>
-            <span class="tag-pill">Vercel</span>
-          </div>
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn" onclick="openModal('portfolioModal4')">
-              Details
-            </button>
-            <button class="btn btn-color-1 project-btn"
-              onclick="window.open('https://student-time-management-app-beta.vercel.app/', '_blank')">
-              Live Demo
-            </button>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Arrow -->
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
-  </section>
-
-  <!-- CONTACT SECTION -->
-  <section id="contact">
-    <p class="section__text__p1">Get in Touch</p>
-    <h1 class="title">Contact Me</h1>
-    <div class="contact-info-upper-container">
-      <div class="contact-info-container">
-        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
-        <p><a href="mailto:caelumz1121@gmail.com">caelumz1121@gmail.com</a></p>
-      </div>
-      <div class="contact-info-container">
-        <img src="./assets/github.png" alt="GitHub icon" class="icon contact-icon" />
-        <p><a href="https://github.com/caelum1121" target="_blank">github.com/caelum1121</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <nav>
-      <div class="nav-links-container">
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <p>Copyright &#169; 2026 Caelum Chang (張芳慈). All Rights Reserved.</p>
-  </footer>
-  <br>
-
-  <!-- MODALS -->
-
-  <!-- Modal 1: Digital Passport (Neax Capstone) -->
-  <div id="portfolioModalDigitalPassport" class="custom-modal">
-    <div class="modal-content">
-      <span class="close-button" onclick="closeModal('portfolioModalDigitalPassport')">&times;</span>
-      <img src="./assets/project-digital-passport.png" alt="Digital Product Passport & IoT Traceability Platform"
-        class="modal-img" />
-      <h2>Digital Product Passport & IoT Traceability Platform</h2>
-      <p><strong>Role:</strong> Lead Cloud & Software Architect | <strong>Client / Org:</strong> Neax & RMIT University
-        (Industry Capstone Project)</p>
-      <p>
-        An enterprise-grade, <strong>AI and blockchain-powered supply chain traceability platform</strong> engineered to
-        streamline trade compliance with strict international regulations, such as the <strong>U.S. Uyghur Forced Labor
-          Prevention Act (UFLPA)</strong>. Focusing primarily on garment manufacturing, it transforms fragmented factory
-        records into a continuous, verifiable, and audit-ready evidence trail.
-      </p>
-      <p>
-        The system initializes the workflow at warehouse intake by collecting supplier and material data via
-        <strong>OCR</strong>, screens entities against the <strong>UFLPA Restricted List</strong>, and links the
-        incoming material batches with real-time factory <strong>IoT telemetry</strong> for robust end-to-end
-        traceability.
-      </p>
-      <ul>
-        <li><strong>Cloud & Serverless Infrastructure:</strong> Built on an EC2-based cloud system leveraging React, AWS
-          Lambda, RDS PostgreSQL, and S3 to convert disparate production logs into standardized daily records.</li>
-        <li><strong>Tri-Fold AI & Statistical Anomaly Detection:</strong> Production telemetry is evaluated through
-          three complementary detection methods: <em>Rules</em>, <em>Z-Score/IQR statistics</em>, and <em>Isolation
-            Forest</em> to detect unusual activity and compliance risks for UFLPA flagging. Results are synthesized via
-          a consensus rule to produce a clear, transparent, and explainable passport verdict for human auditors.</li>
-        <li><strong>Blockchain-Anchored Data Integrity:</strong> Verified events utilize SHA-256 hash chains, where
-          daily hashes are compressed into Merkle roots and anchored to the <strong>Polygon blockchain</strong>,
-          guaranteeing immutable proof while keeping sensitive enterprise data securely off-chain.</li>
-        <li><strong>US-Customs-Audit-Ready DPP:</strong> The final Digital Product Passport (DPP) consolidates complete
-          supply-chain provenance, IoT factory logs, AI verification verdicts, and cryptographic proofs into a single
-          US-Customs-audit-ready package.</li>
-        <li><strong>Academic & Industry Supervision:</strong> Supervised by Dr. Sreenivas Tirumala (Academic Supervisor)
-          & Dr. Khanh Nguyen (Industry Supervisor) with RMIT team "The Trailblazers".</li>
-        <li><strong>Tech Stack:</strong> AWS (EC2, Lambda, RDS PostgreSQL, S3, IAM), Polygon Blockchain, React, Python,
-          Isolation Forest, Z-Score/IQR, IoT Telemetry, OCR, Docker</li>
-      </ul>
-      <div class="modal-links">
-        <a class="modal-link" href="https://www.rmitvn-showcase.com/thetrailblazers" target="_blank">Showcase
-          Website</a>
-        <span class="modal-link" onclick="closeModal('portfolioModalDigitalPassport')">Close</span>
       </div>
     </div>
   </div>
 
-  <!-- Modal 2: DevOps CI/CD & Kubernetes -->
-  <div id="portfolioModalDevOps" class="custom-modal">
-    <div class="modal-content">
-      <span class="close-button" onclick="closeModal('portfolioModalDevOps')">&times;</span>
-      <img src="./assets/project-devops.png" alt="Cloud-Native CI/CD & Kubernetes Infrastructure" class="modal-img" />
-      <h2>Automated Cloud-Native CI/CD & Kubernetes Infrastructure</h2>
-      <p><strong>Role:</strong> DevOps & Systems Infrastructure Engineer | <strong>Course:</strong> Systems Deployment &
-        Operations (COSC2767)</p>
-      <p>
-        Architected and deployed a multi-node production-ready CI/CD infrastructure automating build, test, and
-        zero-downtime microservices delivery.
-      </p>
-      <ul>
-        <li><strong>Automated Pipelines:</strong> Declarative Jenkins multi-branch pipelines integrated with Docker
-          multi-stage builds.</li>
-        <li><strong>Automated Provisioning:</strong> Ansible Playbooks for automated server configuration management and
-          staging/production environment parity.</li>
-        <li><strong>Container Orchestration:</strong> Microservices deployed on Kubernetes (K3s) with Ingress routing,
-          health/liveness probes, and automated self-healing pod recovery.</li>
-        <li><strong>Observability:</strong> Prometheus and Node Exporter monitoring infrastructure providing real-time
-          telemetry and anomaly diagnostics.</li>
-        <li><strong>Tech Stack:</strong> Jenkins, Kubernetes (K3s), Docker, Ansible, Prometheus, Node Exporter, MongoDB,
-          Node.js</li>
-      </ul>
-      <div class="modal-links">
-        <a class="modal-link" href="https://github.com/caelum1121" target="_blank">GitHub Profile</a>
-        <span class="modal-link" onclick="closeModal('portfolioModalDevOps')">Close</span>
+  <!-- MODAL 03: PROFILE & EDUCATION -->
+  <div id="modal-profile" class="peg-modal" role="dialog" aria-modal="true" aria-labelledby="modal-profile-title">
+    <div class="peg-modal-backdrop" data-close-modal></div>
+    <div class="peg-modal-dialog modal-profile-card">
+      <button type="button" class="modal-close-btn" data-close-modal aria-label="Close">&times;</button>
+      <div class="profile-card-header">
+        <img src="./assets/profile-pic.jpg" alt="Caelum Chang" class="profile-avatar" />
+        <div>
+          <span class="profile-kicker">03 / PROFILE &amp; EDUCATION</span>
+          <h2 id="modal-profile-title">Caelum Chang (張芳慈)</h2>
+          <p>Software Developer &amp; Systems Architect</p>
+        </div>
+      </div>
+      <div class="profile-card-grid">
+        <div class="profile-block">
+          <h3>EDUCATION</h3>
+          <p class="pb-title">RMIT University Vietnam</p>
+          <p class="pb-sub">Bachelor of Information Technology (Enterprise Systems)</p>
+        </div>
+        <div class="profile-block">
+          <h3>EXPERIENCE</h3>
+          <p class="pb-title">2+ Years</p>
+          <p class="pb-sub">Software Engineering, Cloud Infrastructure &amp; DevOps Automation</p>
+        </div>
+      </div>
+      <div class="profile-card-footer">
+        <a class="modal-btn primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Open Full Resume (PDF) &nearr;</a>
+        <a class="modal-btn" href="https://github.com/caelum1121" target="_blank" rel="noopener">GitHub &nearr;</a>
       </div>
     </div>
   </div>
 
-  <!-- Modal 3: TRASH! iOS CoreML App -->
-  <div id="portfolioModalTrashIos" class="custom-modal">
-    <div class="modal-content">
-      <span class="close-button" onclick="closeModal('portfolioModalTrashIos')">&times;</span>
-      <img src="./assets/project-trash-ios.png" alt="TRASH! Gamified Waste Sorting iOS App" class="modal-img" />
-      <h2>TRASH! – Gamified Waste Sorting On-Device ML iOS Application</h2>
-      <p><strong>Role:</strong> iOS & Machine Learning Engineer | <strong>Platform:</strong> iOS (Swift / SwiftUI)</p>
-      <p>
-        Designed and developed an offline-first iOS mobile application educating users on waste classification through
-        real-time on-device machine learning and interactive physics-based gamification.
-      </p>
-      <ul>
-        <li><strong>Edge ML Inference:</strong> Integrated Apple CoreML with Vision Framework for real-time camera-based
-          classification of recyclable waste materials without network latency.</li>
-        <li><strong>Interactive UI/UX:</strong> Drag-and-drop physics-based categorization game and time-sensitive quiz
-          interface engineered with SwiftUI.</li>
-        <li><strong>Local Persistence:</strong> Offline-first architecture powered by Apple CoreData.</li>
-        <li><strong>Tech Stack:</strong> Swift, SwiftUI, Apple CoreML, CoreData, Vision Framework, Figma, Git</li>
-      </ul>
-      <div class="modal-links">
-        <a class="modal-link" href="https://github.com/caelum1121" target="_blank">GitHub Profile</a>
-        <span class="modal-link" onclick="closeModal('portfolioModalTrashIos')">Close</span>
+  <!-- MODAL 04: SKILLS (5 Vertical Capsule Cutout Cards) -->
+  <div id="modal-skills" class="peg-modal" role="dialog" aria-modal="true" aria-labelledby="modal-skills-title">
+    <div class="peg-modal-backdrop" data-close-modal></div>
+    <div class="peg-modal-dialog modal-skills-card">
+      <div class="skills-modal-top">
+        <h2 id="modal-skills-title">SKILLS / 技能標籤</h2>
+        <button type="button" class="modal-close-btn" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="skills-capsule-grid">
+        <div class="skill-capsule">
+          <div class="capsule-visual v-software">
+            <span class="capsule-badge">EXPERIENCED</span>
+            <div class="capsule-items">Java<br />JavaScript / TS<br />Python</div>
+          </div>
+          <div class="capsule-label">LANGUAGES</div>
+        </div>
+        <div class="skill-capsule">
+          <div class="capsule-visual v-frontend">
+            <span class="capsule-badge">EXPERIENCED</span>
+            <div class="capsule-items">React / Next.js<br />Node / Express<br />RESTful APIs</div>
+          </div>
+          <div class="capsule-label">FULL-STACK</div>
+        </div>
+        <div class="skill-capsule">
+          <div class="capsule-visual v-cloud">
+            <span class="capsule-badge">EXPERIENCED</span>
+            <div class="capsule-items">AWS Cloud<br />Kubernetes (K3s)<br />Docker / DynamoDB</div>
+          </div>
+          <div class="capsule-label">CLOUD &amp; K8S</div>
+        </div>
+        <div class="skill-capsule">
+          <div class="capsule-visual v-devops">
+            <span class="capsule-badge">EXPERIENCED</span>
+            <div class="capsule-items">Jenkins CI/CD<br />Ansible<br />Prometheus</div>
+          </div>
+          <div class="capsule-label">CI/CD &amp; OPS</div>
+        </div>
+        <div class="skill-capsule">
+          <div class="capsule-visual v-mobile">
+            <span class="capsule-badge">INTERMEDIATE</span>
+            <div class="capsule-items">Swift / SwiftUI<br />Apple CoreML<br />SQL / MySQL</div>
+          </div>
+          <div class="capsule-label">iOS &amp; DATA</div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Modal 4: Commercial Event Ticketing System -->
-  <div id="portfolioModal1" class="custom-modal">
-    <div class="modal-content">
-      <span class="close-button" onclick="closeModal('portfolioModal1')">&times;</span>
-      <img src="./assets/project-1.png" alt="Commercial Event Ticketing System" class="modal-img" />
-      <h2>Commercial Full-Stack Event Ticketing System (Genius Ticket)</h2>
-      <p><strong>Role:</strong> Full Stack Developer | <strong>Course:</strong> Web Programming Studio (COSC3060)</p>
-      <p>
-        Scalable commercial event ticketing platform featuring real-time seat reservation, shopping cart checkout, and
-        community discussion forums.
-      </p>
-      <ul>
-        <li><strong>ACID Transactions:</strong> Normalized relational database schema in MySQL with pessimistic locking
-          mechanisms to eliminate race conditions during high-concurrency booking.</li>
-        <li><strong>Secure RESTful APIs:</strong> Modular backend in Node.js/Express with JWT session authentication and
-          role-based access control (RBAC).</li>
-        <li><strong>Interactive Client:</strong> Dynamic seat selection map and real-time checkout flow built with
-          React.</li>
-        <li><strong>Tech Stack:</strong> React, Node.js, Express, MySQL, JWT Auth, RESTful APIs, Bootstrap, Material-UI
-        </li>
-      </ul>
-      <div class="modal-links">
-        <a class="modal-link" href="https://cosc3060-2024-final-project-team-genius-r4xi.onrender.com/"
-          target="_blank">Live Demo</a>
-        <span class="modal-link" onclick="closeModal('portfolioModal1')">Close</span>
+  <!-- MODAL 05: CONTACT (Accordion Vintage Postage Strips like Sample) -->
+  <div id="modal-contact" class="peg-modal" role="dialog" aria-modal="true" aria-labelledby="modal-contact-title">
+    <div class="peg-modal-backdrop" data-close-modal></div>
+    <div class="peg-modal-dialog modal-contact-card">
+      <div class="contact-modal-top">
+        <h2 id="modal-contact-title">05 / CONTACT DISPATCH</h2>
+        <button type="button" class="modal-close-btn" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="accordion-postage" id="accordion-postage">
+        <div class="postage-strip active" tabindex="0">
+          <div class="strip-label">EMAIL</div>
+          <div class="strip-body">
+            <div class="strip-ornament">DIRECT MAIL DISPATCH</div>
+            <div class="strip-main">caelumz1121@gmail.com</div>
+            <a class="strip-cta" href="mailto:caelumz1121@gmail.com">SEND EMAIL &nearr;</a>
+          </div>
+        </div>
+        <div class="postage-strip" tabindex="0">
+          <div class="strip-label">GITHUB</div>
+          <div class="strip-body">
+            <div class="strip-ornament">OPEN SOURCE REPOSITORY</div>
+            <div class="strip-main">github.com/caelum1121</div>
+            <a class="strip-cta" href="https://github.com/caelum1121" target="_blank" rel="noopener">OPEN GITHUB &nearr;</a>
+          </div>
+        </div>
+        <div class="postage-strip" tabindex="0">
+          <div class="strip-label">RESUME</div>
+          <div class="strip-body">
+            <div class="strip-ornament">CURRICULUM VITAE</div>
+            <div class="strip-main">Caelum Chang &mdash; Full CV (PDF)</div>
+            <a class="strip-cta" href="./assets/resume.pdf" target="_blank" rel="noopener">DOWNLOAD PDF &nearr;</a>
+          </div>
+        </div>
+        <div class="postage-strip" tabindex="0">
+          <div class="strip-label">CITY</div>
+          <div class="strip-body">
+            <div class="strip-ornament">ACADEMIC &amp; BASE</div>
+            <div class="strip-main">RMIT University Vietnam &bull; Remote Ready</div>
+            <span class="strip-cta static">AVAILABLE WORLDWIDE</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Modal 5: ETONG Corporate Website -->
-  <div id="portfolioModal2" class="custom-modal">
-    <div class="modal-content">
-      <span class="close-button" onclick="closeModal('portfolioModal2')">&times;</span>
-      <img src="./assets/project-2.png" alt="Business Website for ETONG" class="modal-img" />
-      <h2>Business Website for ETONG</h2>
-      <p><strong>Role:</strong> Lead Web Developer | <strong>Client:</strong> ETONG Commercial Enterprise</p>
-      <p>
-        Production corporate showcase website featuring a dynamic product catalog, multi-category routing, and
-        responsive customer inquiry forms.
-      </p>
-      <ul>
-        <li><strong>MVC Server Architecture:</strong> Clean Model-View-Controller pattern in Node.js/Express separating
-          business logic, routing, and dynamic data rendering.</li>
-        <li><strong>Modular Styling:</strong> Custom responsive styles authored in SCSS adhering to BEM conventions.
-        </li>
-        <li><strong>Performance Optimization:</strong> Sub-second page loads achieving lighthouse performance scores
-          above 90.</li>
-        <li><strong>Tech Stack:</strong> Node.js, Express, SCSS / SASS, JavaScript (ES6+), MVC Pattern</li>
-      </ul>
-      <div class="modal-links">
-        <a class="modal-link" href="https://e-tong.com" target="_blank">Live Demo</a>
-        <span class="modal-link" onclick="closeModal('portfolioModal2')">Close</span>
+  <!-- PROJECT CASE STUDY MODAL (Scrollable Details + Prev/Next) -->
+  <div id="modal-project" class="peg-modal" role="dialog" aria-modal="true" aria-labelledby="proj-modal-title">
+    <div class="peg-modal-backdrop" data-close-modal></div>
+    <div class="peg-modal-dialog modal-project-viewer">
+      <div class="proj-viewer-bar">
+        <div class="proj-bar-left">
+          <button type="button" id="proj-prev-btn" class="proj-nav-btn" aria-label="Previous project">&lsaquo;</button>
+          <button type="button" id="proj-next-btn" class="proj-nav-btn" aria-label="Next project">&rsaquo;</button>
+          <span id="proj-bar-meta" class="proj-bar-meta">PROJECT CASE STUDY</span>
+        </div>
+        <button type="button" class="modal-close-btn dark" data-close-modal aria-label="Close">&times;</button>
       </div>
-    </div>
-  </div>
 
-  <!-- Modal 6: Student Time Management Solution -->
-  <div id="portfolioModal4" class="custom-modal">
-    <div class="modal-content">
-      <span class="close-button" onclick="closeModal('portfolioModal4')">&times;</span>
-      <img src="./assets/project-4.jpg" alt="Student Time Management Solution" class="modal-img" />
-      <h2>Student Time Management Solution</h2>
-      <p><strong>Role:</strong> Frontend & AI Developer | <strong>Event:</strong> NAVER Vietnam AI Hackathon 2025</p>
-      <p>
-        AI-powered productivity and schedule management solution designed for university students to optimize study
-        efficiency and daily task execution.
-      </p>
-      <ul>
-        <li><strong>Frontend Architecture:</strong> React 18, TypeScript, Vite, and modern CSS3 Grid/Flexbox layouts.
-        </li>
-        <li><strong>AI Features:</strong> Smart task suggestions, automated time estimation, and productivity analysis.
-        </li>
-        <li><strong>State & Data:</strong> Full CRUD operations, multi-view calendar & analytics, and LocalStorage data
-          import/export.</li>
-        <li><strong>Tech Stack:</strong> React 18, TypeScript, Vite, CSS3, Vercel, Netlify CI/CD</li>
-      </ul>
-      <div class="modal-links">
-        <a class="modal-link" href="https://student-time-management-app-beta.vercel.app/" target="_blank">Live Demo</a>
-        <span class="modal-link" onclick="closeModal('portfolioModal4')">Close</span>
+      <div class="proj-viewer-stage">
+        <img id="proj-modal-img" src="" alt="" />
+      </div>
+
+      <div id="proj-thumb-strip" class="proj-thumb-strip"></div>
+
+      <div id="proj-info-panel" class="proj-info-panel">
+        <div class="proj-info-left">
+          <div class="proj-info-meta-row">
+            <div>
+              <span class="info-label">PROJECT</span>
+              <h2 id="proj-modal-title" class="info-title"></h2>
+            </div>
+            <div>
+              <span class="info-label">YEAR</span>
+              <div id="proj-modal-year" class="info-value"></div>
+            </div>
+            <div>
+              <span class="info-label">ROLE</span>
+              <div id="proj-modal-role" class="info-value"></div>
+            </div>
+          </div>
+          <div id="proj-modal-tags" class="proj-modal-tags"></div>
+          <div id="proj-modal-links" class="proj-modal-links"></div>
+        </div>
+        <div class="proj-info-right">
+          <p id="proj-modal-summary" class="proj-summary"></p>
+          <ul id="proj-modal-highlights" class="proj-highlights"></ul>
+        </div>
       </div>
     </div>
   </div>
