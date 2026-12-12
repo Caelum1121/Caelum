@@ -4,6 +4,93 @@
 
 const PROJECTS = [
   {
+    id: "hearkind-ios",
+    year: "2026",
+    title: "HearKind – Family-Centered Hearing Wellness iOS App",
+    domain: "iOS / Audio & Accessibility",
+    primaryStack: "SwiftUI, AVFoundation, Swift Charts, Vision",
+    role: "iOS & Accessibility Engineer",
+    image: "./assets/project-hearkind.jpg",
+    accentBg: "#7c9898",
+    tags: [
+      "Swift",
+      "SwiftUI",
+      "AVFoundation",
+      "Swift Charts",
+      "Vision OCR",
+      "Swift Student Challenge"
+    ],
+    summary:
+      "Offline-first iOS hearing wellness app empowering older adults to track 7-day hearing trends and share plain-language Care Summaries with family—prioritizing dignity over surveillance.",
+    highlights: [
+      "AVAudioEngine live ambient room-noise calibration and click-free pure-tone frequency synthesis (500 Hz–4 kHz) paired with AVSpeechSynthesizer speech-in-noise checks.",
+      "Swift Charts 7-day Weekly Check-in Cycle correlating daily hearing checks with Listening Habits aligned to WHO/Apple 80 dB Safe Listening thresholds.",
+      "Elder-first ergonomics (56pt+ targets, AX5 Dynamic Type, VoiceOver) with ImageRenderer clinic PDF export and offline Vision OCR medical document archiving."
+    ],
+    links: [
+      { label: "GitHub Repository", url: "https://github.com/Caelum1121/HeardKind" }
+    ]
+  },
+  {
+    id: "smartlight-ios",
+    year: "2026",
+    title: "SmartLight – Circadian Bedside Lamp & Sleep System",
+    domain: "iOS / watchOS / BLE IoT",
+    primaryStack: "SwiftUI, CoreBluetooth, HealthKit, watchOS",
+    role: "Apple Platforms & BLE Systems Engineer",
+    image: "./assets/project-smartlight.jpg",
+    accentBg: "#b58b52",
+    tags: [
+      "SwiftUI",
+      "watchOS",
+      "CoreBluetooth",
+      "HealthKit",
+      "Swift Charts",
+      "macOS Virtual ESP32"
+    ],
+    summary:
+      "Cross-platform smart circadian bedside lighting ecosystem (iOS, watchOS, and macOS Virtual ESP32 simulator) pairing Apple Watch sleep detection with a custom BLE dual-CCT lamp protocol.",
+    highlights: [
+      "Custom 6–16 byte little-endian BLE GATT binary protocol (SmartLightKit) driving logarithmic human-eye dimming, dual-CCT color temperature, and local RTC schedules.",
+      "Apple Watch sleep-onset detection (heart-rate drop + wrist stillness) with 45s fade-out undo, 2% amber nightlight on movement, and Digital Crown dimming.",
+      "Built-in macOS CoreBluetooth Virtual ESP32 peripheral simulator and 35-second full-night sandbox for hardware-free end-to-end BLE testing."
+    ],
+    links: [
+      { label: "GitHub Repository", url: "https://github.com/Caelum1121/SmartLight" }
+    ]
+  },
+  {
+    id: "rentxe-platform",
+    year: "2026",
+    title: "RentXe – Motorbike & Car Rental Marketplace",
+    domain: "Full-Stack / Process & Tools",
+    primaryStack: "Java 21, Spring Boot, React 18, Docker",
+    role: "Product Owner & Backend Engineer",
+    image: "./assets/project-rentxe.jpg",
+    accentBg: "#7d91a8",
+    tags: [
+      "Java 21",
+      "Spring Boot",
+      "React 18",
+      "MySQL",
+      "Docker Compose",
+      "GitHub Actions CI/CD"
+    ],
+    summary:
+      "Full-stack online motorbike and car rental marketplace engineered under Agile/Scrum practices for RMIT Software Engineering: Process & Tools, featuring a modular monolith backend and automated CI/CD.",
+    highlights: [
+      "Java 21 & Spring Boot Modular Monolith (identity, company, vehicle, search, booking, rental, review, admin, and AI Rental Assistant) backed by MySQL 8.",
+      "React 18 SPA with Bootstrap 5 and 22-screen Figma design system, containerized with multi-service Docker Compose.",
+      "Automated GitHub Actions CI/CD pipeline running JUnit 5 + Mockito + JaCoCo coverage gates, Vite builds, and GHCR container smoke tests."
+    ],
+    links: [
+      {
+        label: "GitHub Repository",
+        url: "https://github.com/BuiPhuongDongQuan/sept-2026-team-project-group-15"
+      }
+    ]
+  },
+  {
     id: "digital-passport",
     year: "2025",
     title: "Digital Product Passport & IoT Traceability Platform",
@@ -38,7 +125,7 @@ const PROJECTS = [
     domain: "DevOps / Infrastructure",
     primaryStack: "Jenkins, K3s, Docker, Ansible",
     role: "DevOps & Systems Infrastructure Engineer",
-    image: "./assets/project-devops.png",
+    image: "./assets/Project-3.png",
     accentBg: "#9b96a8",
     tags: [
       "Jenkins",
@@ -142,36 +229,6 @@ const PROJECTS = [
     ],
     links: [
       { label: "Live Demo", url: "https://etong.onrender.com/" }
-    ]
-  },
-  {
-    id: "ai-time-management",
-    year: "2025",
-    title: "Student Time Management Solution (AI Hackathon)",
-    domain: "AI Productivity Web",
-    primaryStack: "React 18, TypeScript, Vite",
-    role: "Frontend & AI Developer",
-    image: "./assets/project-4.jpg",
-    accentBg: "#cbb56b",
-    tags: [
-      "React 18",
-      "TypeScript",
-      "Vite",
-      "AI Suggestions",
-      "Vercel"
-    ],
-    summary:
-      "AI-powered productivity and schedule management solution built for NAVER Vietnam AI Hackathon 2025 to help university students optimize daily execution.",
-    highlights: [
-      "Smart task suggestions, automated time estimation, and productivity analytics.",
-      "Full CRUD operations, multi-view calendar, and LocalStorage data import/export.",
-      "Built with React 18, TypeScript, and Vite with CI/CD deployment on Vercel."
-    ],
-    links: [
-      {
-        label: "Live Demo",
-        url: "https://student-time-management-app-beta.vercel.app/"
-      }
     ]
   }
 ];
