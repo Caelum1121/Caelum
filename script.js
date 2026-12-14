@@ -66,7 +66,7 @@ const PROJECTS = [
     domain: "Full-Stack / Process & Tools",
     primaryStack: "Java 21, Spring Boot, React 18, Docker",
     role: "Product Owner & Backend Engineer",
-    image: "./assets/project-rentxe.jpg",
+    image: "./assets/project-rentxe.png",
     accentBg: "#7d91a8",
     tags: [
       "Java 21",
